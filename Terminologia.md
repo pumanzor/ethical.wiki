@@ -1,0 +1,19 @@
+## Vulnerabilidad
+
+La vulnerabilidad se define como un defecto o una debilidad dentro del activo que podría usarse para obtener acceso no autorizado a él. El compromiso exitoso de una vulnerabilidad puede generar manipulación de datos, elevación de privilegios, etc.
+
+## Amenaza
+
+Una amenaza representa un posible peligro para el sistema informático. Representa algo que una organización no quiere que suceda. Una explotación exitosa de la vulnerabilidad es una amenaza. Una amenaza puede ser un pirata informático malintencionado que intenta obtener acceso no autorizado a un activo.
+
+## Exploit
+
+Un exploit es algo que aprovecha la vulnerabilidad de un activo para provocar un comportamiento involuntario o imprevisto en un sistema de destino, que permitiría a un atacante obtener acceso a datos o información.
+
+## Riesgo
+
+Un riesgo se define como el impacto (daño) resultante del compromiso exitoso de un activo. Por ejemplo, una organización que ejecuta un servidor apache tomcat vulnerable representa una amenaza para una organización y el daño / pérdida que se causa al activo se define como un riesgo.
+
+Normalmente, un riesgo puede calcularse usando la siguiente ecuación:
+
+                            Riesgo = Amenaza * vulnerabilidades * impacto
