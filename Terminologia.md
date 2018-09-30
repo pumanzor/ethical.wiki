@@ -17,3 +17,7 @@ Un riesgo se define como el impacto (daño) resultante del compromiso exitoso de
 Normalmente, un riesgo puede calcularse usando la siguiente ecuación:
 
                             Riesgo = Amenaza * vulnerabilidades * impacto
+
+## Activo
+
+Un activo es cualquier dato, dispositivo u otro componente del entorno que admita actividades relacionadas con la información que deberían estar protegidas de cualquier persona además de las personas a las que se les permite ver o manipular los datos / información.
