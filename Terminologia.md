@@ -21,3 +21,15 @@ Normalmente, un riesgo puede calcularse usando la siguiente ecuación:
 ## Activo
 
 Un activo es cualquier dato, dispositivo u otro componente del entorno que admita actividades relacionadas con la información que deberían estar protegidas de cualquier persona además de las personas a las que se les permite ver o manipular los datos / información.
+
+
+## ¿Qué es una prueba de penetración? Pentest
+
+Una prueba de penetración es una subclase de hacking ético; comprende un conjunto de métodos y procedimientos que tienen como objetivo probar / proteger la seguridad de una organización. Las pruebas de penetración resultan útiles para encontrar vulnerabilidades en una organización y verifican si un atacante podrá explotarlas para obtener acceso no autorizado a un activo.
+
+## Evaluaciones de vulnerabilidad versus prueba de penetración 
+
+A menudo, una evaluación de vulnerabilidad se confunde con una prueba de penetración; sin embargo, estos términos tienen significados completamente diferentes. En una evaluación de vulnerabilidad, nuestro objetivo es descubrir todas las vulnerabilidades en un activo y documentarlas en consecuencia.
+
+Sin embargo, en una prueba de penetración, debemos simular como un atacante para ver si realmente podemos explotar una vulnerabilidad y documentar las vulnerabilidades que fueron explotadas y las que resultaron ser falsas positivas.
+
