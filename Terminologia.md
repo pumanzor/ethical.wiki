@@ -33,6 +33,21 @@ A menudo, una evaluación de vulnerabilidad se confunde con una prueba de penetr
 
 Sin embargo, en una prueba de penetración, debemos simular como un atacante para ver si realmente podemos explotar una vulnerabilidad y documentar las vulnerabilidades que fueron explotadas y las que resultaron ser falsas positivas.
 
-Preengagment
+## Preengagment
 
 Antes de comenzar a hacer una prueba de penetración, hay muchas cosas que necesita discutir con los clientes. Esta es la fase en la que tanto el cliente como un representante de su compañía se sientan y discuten sobre los requisitos legales y las "reglas de compromiso".
+
+## Rules of Engagement
+
+Cada prueba de penetración que realice comprendería las reglas de participación, que básicamente define cómo se establecería una prueba de penetración, qué metodología se usaría, las fechas de inicio y finalización, los hitos, los objetivos de la prueba de penetración, las responsabilidades y responsabilidades, etc. Todos ellos deben ser acordados mutuamente entre el cliente y el representante antes de comenzar la prueba de penetración.
+
+Los siguientes son requisitos importantes que están presentes en casi todas las ROE:
+
+- Las partes deben firmar un "permiso para piratear" y un acuerdo de "confidencialidad".
+- El alcance del compromiso y qué parte de la organización debe ser probada.
+- La duración del proyecto incluyendo tanto la fecha de inicio como la de finalización.
+- La metodología a utilizar para realizar una prueba de penetración.
+- Los objetivos de una prueba de penetración.
+- Las técnicas permitidas y no permitidas, ya sea que se realicen o no las pruebas de denegación de servicio.
+- Los pasivos y responsabilidades, que se deciden con antelación. Como probador de penetración, puede entrar en algo que no debería ser accesible, causando una denegación de servicio;
+Además, puede acceder a información confidencial como tarjetas de crédito. Por lo tanto, los pasivos deben definirse antes del compromiso.
