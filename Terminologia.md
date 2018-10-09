@@ -33,3 +33,6 @@ A menudo, una evaluación de vulnerabilidad se confunde con una prueba de penetr
 
 Sin embargo, en una prueba de penetración, debemos simular como un atacante para ver si realmente podemos explotar una vulnerabilidad y documentar las vulnerabilidades que fueron explotadas y las que resultaron ser falsas positivas.
 
+Preengagment
+
+Antes de comenzar a hacer una prueba de penetración, hay muchas cosas que necesita discutir con los clientes. Esta es la fase en la que tanto el cliente como un representante de su compañía se sientan y discuten sobre los requisitos legales y las "reglas de compromiso".
