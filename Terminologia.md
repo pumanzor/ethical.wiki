@@ -50,3 +50,20 @@ Los siguientes son requisitos importantes que están presentes en casi todas las
 - Los objetivos de una prueba de penetración.
 - Las técnicas permitidas y no permitidas, ya sea que se realicen o no las pruebas de denegación de servicio.
 - Los pasivos y responsabilidades, que se deciden con antelación. Como pentester, puede entrar en algo que no debería ser accesible, causando una denegación de servicio; Además, puede acceder a información confidencial como tarjetas de crédito. Por lo tanto, los pasivos deben definirse antes del compromiso.
+
+
+1.- Descubrimiento. Es la primera etapa del servicio, en donde se descubren las infraestructuras TI, aplicaciones y se
+definen las políticas a auditar
+
+2. Priorización de activos: Corresponde a la etapa donde se realiza la priorización de activos de TI, según la criticidad que tienen para el negocio
+
+3. Evaluación de Vulnerabilidades; Aquí se descubren todas las brechas de seguridad que tienen los diferentes activos de TI, esto está basado en una gran base de datos que es actualizada diariamente con las nuevas vulnerabilidades
+descubiertas en el mercado
+
+4. Reportes de Vulnerabilidades; Luego se procede a generar los diferentes formatos de reportes, donde podemos encontrar informes técnicos, ejecutivos, de riesgo según la prioridad de los activos y soluciones a cada una
+de las vulnerabilidades reportadas, para que los encargados de los activos puedan generar la solución
+
+5. Solución de Vulnerabilidades; A través del Security Operation Center, se deberá asignar ticket de remediación a cada uno de los encargados de los activos de TI o Comunicaciones, según las vulnerabilidades descubiertas en la
+etapa de evaluación, o bien se puede realizar de forma automática.
+
+6. Verificación; Finalmente se vuelve a verificar si las remediaciones fueron generadas, completando el ciclo de auditoría.
