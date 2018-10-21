@@ -76,3 +76,7 @@ etapa de evaluación, o bien se puede realizar de forma automática.
 Antes de comenzar una prueba o test de penetración, es una buena práctica establecer hitos para que su proyecto se entregue según las fechas establecidas en las reglas de participación.
 
 Se puede utilizar una carta GANTT o un sitio web como Basecamp que ayude a establecer hitos para realizar un seguimiento del progreso. La siguiente es una tabla que define los hitos seguidos por la fecha en que deben cumplirse.
+
+![gantt1](https://github.com/pumanzor/ethical/blob/master/images/GanttChartAnatomyES.svg.png)
+
+![gantt2](https://github.com/pumanzor/ethical/blob/master/images/gantt2.png)
