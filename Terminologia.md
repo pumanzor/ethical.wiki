@@ -86,4 +86,34 @@ Se puede utilizar una carta GANTT o un sitio web como Basecamp que ayude a estab
 
 En cada prueba de penetración, la metodología y los informes son los pasos más importantes. Hablemos primero de la metodología. Existen varios tipos diferentes de metodologías de prueba de penetración que abordan cómo se debe realizar una prueba de penetración. Algunos de ellos se discuten en breve a continuación.
 
-[OSSTMM](http://www.isecom.org/mirror/OSSTMM.3.pdf)
+## OSSTMM
+
+[OSSTMM Manual](http://www.isecom.org/mirror/OSSTMM.3.pdf)
+
+[OSSTMM DL ](http://www.isecom.org/research/)
+
+### Propósito
+
+Su principal propósito es proveer de una metodología científica para examinar la organización, realizando
+pruebas sobre la seguridad de adentro hacia afuera. Un segundo propósito es proveer guías para el auditor de
+sistemas, destinadas a la certificación de la organización en cuanto a los requisitos del ISECOM.
+
+El Documento provee una serie de descripciones específicas para el desarrollo de un test de seguridad operacional sobre todos los canales incluyendo aspectos físicos, humanos, telecomunicaciones, medios inalámbricos, redes de datos y cualquier otra descripción derivada de una métrica real.
+
+### Tipos de test
+
+Las pruebas de seguridad pueden abarcar todas las formas y tipos, que van desde la intrusión, hasta la
+auditoria guiada. El OSSTMM contempla seis tipos de test.
+
+* Blindaje o Hacking Ético.
+* Doble blindaje, auditoría de Caja Negra o Pruebas de Penetración.
+* De Caja Gris.
+* De Doble Caja Gris.
+* Test Tándem o Secuencial.
+* Inverso
+
+
+### Ámbito o competencia
+
+El ámbito debe abarcar toda la seguridad operativa, y comprometerse en las diferentes áreas o canales como lo
+describe el manual
