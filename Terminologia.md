@@ -80,3 +80,10 @@ Se puede utilizar una carta GANTT o un sitio web como Basecamp que ayude a estab
 ![gantt1](https://github.com/pumanzor/ethical/blob/master/images/GanttChartAnatomyES.svg.png)
 
 ![gantt2](https://github.com/pumanzor/ethical/blob/master/images/gantt2.png)
+
+
+## Pentest Metodologías
+
+En cada prueba de penetración, la metodología y los informes son los pasos más importantes. Hablemos primero de la metodología. Existen varios tipos diferentes de metodologías de prueba de penetración que abordan cómo se debe realizar una prueba de penetración. Algunos de ellos se discuten en breve a continuación.
+
+[OSSTMM](http://www.isecom.org/mirror/OSSTMM.3.pdf)
