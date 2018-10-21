@@ -121,3 +121,15 @@ describe el manual
 ![osstmm](https://github.com/pumanzor/ethical/blob/master/images/osstmm2.png)
 
 El manual de metodología de pruebas de seguridad de código abierto (OSSTMM) básicamente incluye casi todos los pasos involucrados en una prueba de penetración. La metodología empleada para la prueba de penetración es concisa, pero es un proceso engorroso que dificulta su implementación en nuestra vida cotidiana. Las pruebas de penetración, a pesar de ser tediosas, exigen una gran cantidad de dinero de los presupuestos de la empresa para su finalización, que a menudo no son satisfechas por un gran número de organizaciones.
+
+## NIST
+
+NIST, por otro lado, es más completo que OSSTMM, y es algo que podría aplicar diariamente y en compromisos cortos. La imagen siguiente  indica los cuatro pasos de la metodología, a saber, planificación, descubrimiento, ataque e informe.
+
+
+
+Las pruebas comienzan con la fase de planificación, donde se decide cómo se realizará el compromiso. A esto le sigue la fase de descubrimiento, que se divide en dos partes: la primera parte incluye la recopilación de información, el escaneo de la red, la identificación del servicio y la detección del sistema operativo, y la segunda parte implica la evaluación de la vulnerabilidad.
+
+Después de la fase de descubrimiento, viene la fase de ataque, que es el corazón de cada prueba de penetración. Si puede comprometer un objetivo y se descubre un nuevo host, en caso de que el sistema tenga doble conexión o esté conectado con múltiples interfaces, volverá al paso 2, es decir, descubrimiento, y lo repetirá hasta que no haya objetivos. izquierda. Las flechas indicadoras en la fase de bloqueo y la fase de ataque al informe.
+La fase indica que planificas algo y lo informas: atacas a un objetivo e informas los resultados.
+La organización también tiene una versión más detallada de la tabla analizada anteriormente, que en realidad explica más sobre la fase de ataque. Consiste en cosas tales como "obtener acceso", "aumentar los privilegios", "navegar por el sistema" e "instalar herramientas adicionales". Pasaremos a través de cada uno de estos pasos en detalle en los siguientes capítulos.
