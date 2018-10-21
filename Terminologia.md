@@ -119,3 +119,5 @@ El ámbito debe abarcar toda la seguridad operativa, y comprometerse en las dife
 describe el manual
 
 ![osstmm](https://github.com/pumanzor/ethical/blob/master/images/osstmm2.png)
+
+El manual de metodología de pruebas de seguridad de código abierto (OSSTMM) básicamente incluye casi todos los pasos involucrados en una prueba de penetración. La metodología empleada para la prueba de penetración es concisa, pero es un proceso engorroso que dificulta su implementación en nuestra vida cotidiana. Las pruebas de penetración, a pesar de ser tediosas, exigen una gran cantidad de dinero de los presupuestos de la empresa para su finalización, que a menudo no son satisfechas por un gran número de organizaciones.
