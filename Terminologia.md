@@ -126,7 +126,7 @@ El manual de metodología de pruebas de seguridad de código abierto (OSSTMM) b�
 
 NIST, por otro lado, es más completo que OSSTMM, y es algo que podría aplicar diariamente y en compromisos cortos. La imagen siguiente  indica los cuatro pasos de la metodología, a saber, planificación, descubrimiento, ataque e informe.
 
-
+![NIST](https://github.com/pumanzor/ethical/blob/master/images/nist1.png)
 
 Las pruebas comienzan con la fase de planificación, donde se decide cómo se realizará el compromiso. A esto le sigue la fase de descubrimiento, que se divide en dos partes: la primera parte incluye la recopilación de información, el escaneo de la red, la identificación del servicio y la detección del sistema operativo, y la segunda parte implica la evaluación de la vulnerabilidad.
 
