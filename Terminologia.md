@@ -49,5 +49,4 @@ Los siguientes son requisitos importantes que están presentes en casi todas las
 - La metodología a utilizar para realizar una prueba de penetración.
 - Los objetivos de una prueba de penetración.
 - Las técnicas permitidas y no permitidas, ya sea que se realicen o no las pruebas de denegación de servicio.
-- Los pasivos y responsabilidades, que se deciden con antelación. Como probador de penetración, puede entrar en algo que no debería ser accesible, causando una denegación de servicio;
-Además, puede acceder a información confidencial como tarjetas de crédito. Por lo tanto, los pasivos deben definirse antes del compromiso.
+- Los pasivos y responsabilidades, que se deciden con antelación. Como pentester, puede entrar en algo que no debería ser accesible, causando una denegación de servicio; Además, puede acceder a información confidencial como tarjetas de crédito. Por lo tanto, los pasivos deben definirse antes del compromiso.
