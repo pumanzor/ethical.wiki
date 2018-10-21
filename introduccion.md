@@ -21,3 +21,11 @@ una organización para encontrar vulnerabilidades que un atacante podría explot
 quien usa su conocimiento para propósitos negativos. A menudo son referidos por los medios de comunicación.
 como hackers
 3. Gray hat hacker: este tipo de pirata informático es un intermediario entre un white hat y un Black hat hacker. Por ejemplo, un hacker Gray hat trabajaría como un profesional de seguridad para una organización y se lo revelaría de manera responsable; sin embargo, él o ella puede dejar una puerta trasera para acceder a ella más tarde y también puede vender la información confidencial, obtenida después del compromiso del servidor objetivo de la compañía, a los competidores.
+
+Del mismo modo, tenemos categorías de hackers sobre las cuales usted podría escuchar muchas veces. Algunos de ellos son los siguientes:
+
+1.  Script Kiddie: también conocido como skid, este tipo de hacker es alguien que carece de conocimientos sobre cómo funciona un exploit y se basa en el uso de exploits que otra persona creó. Un script kiddie puede comprometer un objetivo, pero ciertamente no puede depurar o modificar un exploit en caso de que no funcione.
+
+2.- Hacktivista: los hacktivistas se definen como un grupo de hackers que piratean sistemas informáticos por una causa o propósito. El propósito puede ser la ganancia política, la libertad de expresión, los derechos humanos, etc.
+
+3.- Ethical Hacking:  es una persona contratada y autorizada por una organización para atacar sus sistemas con el fin de identificar vulnerabilidades, que un atacante podría aprovechar. La única diferencia entre los términos "hacking" y "hacking etico" es el permiso.
