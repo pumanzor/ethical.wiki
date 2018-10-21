@@ -117,3 +117,5 @@ auditoria guiada. El OSSTMM contempla seis tipos de test.
 
 El ámbito debe abarcar toda la seguridad operativa, y comprometerse en las diferentes áreas o canales como lo
 describe el manual
+
+![osstmm](https://github.com/pumanzor/ethical/blob/master/images/osstmm2.png)
