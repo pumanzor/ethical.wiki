@@ -67,3 +67,6 @@ de las vulnerabilidades reportadas, para que los encargados de los activos pueda
 etapa de evaluación, o bien se puede realizar de forma automática.
 
 6. Verificación; Finalmente se vuelve a verificar si las remediaciones fueron generadas, completando el ciclo de auditoría.
+
+
+![ventas](https://github.com/pumanzor/forensics/blob/master/images/enviosssd.png)
