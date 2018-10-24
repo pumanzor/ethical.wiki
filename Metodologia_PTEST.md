@@ -10,7 +10,9 @@
 
 # Pre-engagement
 
-#Intelligence Gathering
+***
+
+# Intelligence Gathering
 
 Esta sección define las actividades de recopilación de inteligencia de una prueba de penetración. El propósito de este documento es proporcionar un estándar diseñado específicamente para el reconocimiento del pentester contra un objetivo (generalmente corporativo, militar o relacionado). El documento detalla el proceso de pensamiento y los objetivos del reconocimiento pentesting, y cuando se usa correctamente, nos ayuda a producir un plan altamente estratégico para atacar un objetivo.
 
