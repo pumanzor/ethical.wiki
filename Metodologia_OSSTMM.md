@@ -1,5 +1,16 @@
 # OSSTMM
 
+* Seguridad de la información.
+* Seguridad de los procesos.
+* Seguridad en la tecnología de Internet.
+* Seguridad en la comunicaciones.
+* Seguridad inalambrica.
+* Seguridad Física.
+
+
+***
+
+
 Capítulo 1: Que necesitas saber
 
 Capítulo 2: Que necesitas hacer
