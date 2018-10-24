@@ -36,4 +36,24 @@ Realizamos la recopilacion via fuentes abiertas para determinar varios puntos de
 
 OSINT puede no ser preciso u oportuno. Las fuentes de información se pueden manipular de forma deliberada / accidental para reflejar datos erróneos, la información puede volverse obsoleta a medida que pasa el tiempo, o simplemente estar incompleta.
 
-No abarca el buceo en basureros ni ningún método para recuperar información de la compañía de los elementos físicos que se encuentran en las instalaciones.(google cache)
+No abarca el buceo en basureros ni ningún método para recuperar información de la compañía de los elementos físicos que se encuentran en las instalaciones.(google cache)-
+
+## Selección de objetivos
+
+## Identificación y nombre del objetivo
+
+Al acercarse a una organización objetivo, es importante comprender que una empresa puede tener varios Dominios de nivel superior (TDL) y empresas auxiliares diferentes. Si bien esta información debería haber sido descubierta durante la fase de alcance, no es tan inusual identificar dominios de servidores adicionales y compañías que pueden no haber sido parte del alcance inicial que se analizó en la fase previa al compromiso. Por ejemplo, una empresa puede tener un TDL de .com. Sin embargo, también pueden tener .org .co.uk y .mobi. 
+
+Es posible que estos tengan que ser parte del alcance revisado, o pueden estar fuera de los límites. De cualquier manera, se debe esclarecer con el cliente antes de que comience la prueba. Tampoco es tan infrecuente que una empresa tenga una serie de empresas secundarias debajo de ellas. Por ejemplo, General Electric y Proctor and Gamble poseen una gran cantidad de empresas más pequeñas.
+
+## Considere cualquier limitación de las Reglas de compromiso
+
+En este punto, es una buena idea revisar las Reglas de compromiso. Es común que estos se olviden durante una prueba. A veces, como evaluadores, estamos tan envueltos en lo que encontramos y las posibilidades de ataque que olvidamos qué direcciones IP, dominios y redes podemos atacar. Siempre, haga referencia a las Reglas de Compromiso para mantener sus pruebas enfocadas. Esto no solo es importante desde la perspectiva del legal, sino que también es importante desde la perspectiva de la fluencia del alcance. Cada vez que uno se desvía de los objetivos centrales de la prueba, cuesta tiempo. Y a largo plazo eso puede costarle dinero a su empresa.
+
+## Considere la duración del tiempo para la prueba
+
+La cantidad de tiempo para la prueba total afectará directamente la cantidad de recopilación de inteligencia que se puede realizar. Hay algunas pruebas en las que el tiempo total es de dos a tres meses. En estos compromisos, una compañía de pentesting pasaría una cantidad tremenda de tiempo investigando cada una de las unidades de negocios principales y personal de la compañía. Sin embargo, para pruebas más cortas, los objetivos pueden ser mucho más tácticos. Por ejemplo, probar una aplicación web específica puede no requerir que investigue los registros financieros del CEO de la compañía.
+
+## Considere el objetivo final de la prueba
+
+Cada prueba tiene un objetivo final en mente: un activo o proceso particular que la organización considera crítico. Teniendo en cuenta el resultado final, la fase de recopilación de inteligencia debe asegurarse de incluir todos los elementos secundarios y terciarios que rodean la meta final. Ya se trate de tecnologías de soporte, terceros, personal relevante, etc. Asegurándose de mantener el enfoque en los activos críticos se asegura que los elementos de inteligencia menos relevantes se desactualicen y categoricen como tales para no intervenir en el proceso de análisis.
