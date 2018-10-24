@@ -22,3 +22,18 @@ Pentest más avanzado, Redteam, de alcance completo. Toda la información del ni
 
 Un esfuerzo de recopilación de información de nivel 3 sería apropiado para analizar y atacar a un segmento de la red del Ejército en un país extranjero para encontrar las debilidades que podrían ser explotadas por un ciudadano externo o foráneo.
 
+## Reconocimiento y recopilacion de información
+
+Intelligence Gathering realiza un reconocimiento contra un objetivo para recopilar la mayor cantidad de información posible para ser utilizada al penetrar en el objetivo durante las fases de evaluación de vulnerabilidad y explotación. Cuanta más información pueda recopilar durante esta fase, más vectores de ataque podrá utilizar en el futuro.
+
+La inteligencia de fuente abierta (OSINT) es una forma de gestión de recopilación de inteligencia que implica encontrar, seleccionar y adquirir información de fuentes disponibles públicamente y analizarla para producir inteligencia accionable.
+
+## Por que hacerlo
+
+Realizamos la recopilacion via fuentes abiertas para determinar varios puntos de entrada en una organización. Estos puntos de entrada pueden ser físicos, electrónicos y / o humanos. Muchas compañías no toman en cuenta qué información sobre ellos mismos colocan en público y cómo un atacante determinado puede utilizar esta información. Además, muchos empleados no toman en cuenta qué información colocan sobre ellos mismos en público y cómo se puede usar esa información para atacarlos a ellos o a sus empleadores.
+
+## Que no es
+
+OSINT puede no ser preciso u oportuno. Las fuentes de información se pueden manipular de forma deliberada / accidental para reflejar datos erróneos, la información puede volverse obsoleta a medida que pasa el tiempo, o simplemente estar incompleta.
+
+No abarca el buceo en basureros ni ningún método para recuperar información de la compañía de los elementos físicos que se encuentran en las instalaciones.(google cache)
