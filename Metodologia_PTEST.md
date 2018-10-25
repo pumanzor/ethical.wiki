@@ -1,4 +1,4 @@
-# En este capitulo revisaremos la metodologia PTEST la cual es compone de 5 partes:
+# En este capitulo revisaremos la metodologia PTEST la cual se compone de 7 fases:
 
 * Pre-engagement Interactions
 * Intelligence Gathering
