@@ -65,3 +65,16 @@ Los dispositivos no deben bloquearse al ser escaneados y, si lo hacen, los fabri
 * El uso de los modos de temporización -T2 o más lentos (-Tl, - TO) puede reducir las posibilidades de que un escaneo de puerto dañe un sistema, aunque ralentiza dramáticamente su escaneo. Las cajas Linux más antiguas tenían un demonio identd que bloquearía los servicios temporalmente si se accedía con demasiada frecuencia. Esto podría ocurrir en un escaneo de puertos, así como durante situaciones legítimas de alta carga. Un tiempo más lento podría ayudar aquí. Estos modos de tiempo lento solo deben usarse como último recurso, ya que pueden ralentizar los escaneos en un orden de magnitud o más.
 
 * Limite la cantidad de puertos y máquinas escaneadas a la cantidad mínima requerida. Cada máquina escaneada tiene una probabilidad mínima de bloquearse, por lo que reducir el número de máquinas mejora sus probabilidades. Reducir la cantidad de puertos escaneados reduce los riesgos para los hosts finales así como para los dispositivos de red. Muchos dispositivos NAT/firewall mantienen una entrada de estado para cada sonda de puerto. La mayoría de ellos caducan las entradas antiguas cuando la tabla se llena, pero algunas implementaciones fallan en su lugar. La reducción de los puertos/hosts escaneados reduce la cantidad de entradas de estado y, por lo tanto, puede ayudar a que esos dispositivos permanezcan despiertos.
+
+
+***
+
+## Host Discovery, ejemplo
+
+- nmap target.tld, target.tld/32, nmap 64.13.134.52
+- nmap target.tld/24, nmap 64.13.134.52/24, nmap 64.13.134.0-255
+- nmap 64.13.134.52/24 --exclude target.tld,microsoft.com
+- nmap 10.0.0.0/8 --exclude 10.6.0.0/16,ultra-sensitive-host.company.com
+- nmap -6 2001:800:40:2a03::3
+
+
