@@ -6,7 +6,9 @@ Nmap 1997
 
 ### 2.- host discovery
 
-### 3.- Reverse DNS resolution
+### 3.- Reverse DNS resolution:
+
+Una vez que Nmap haya determinado qué hosts escanear, buscará la resolucion inversa de DNS de todos los hosts encontrados en línea por el escaneo de ping. A veces el nombre de un host proporciona pistas sobre su función y los nombres hacen que los informes sean más legibles que proporcionar solo números de IP. Este paso se puede omitir con la opción -n (sin resolución), o expandir para cubrir todas las IP de destino con -R (resolver todo).
 
 ### 4.- Port Scanning:
 
