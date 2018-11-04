@@ -39,3 +39,13 @@ El motor de secuencias de comandos de Nmap (NSE, por sus siglas en inglés) util
 
 Finalmente, Nmap reune toda la información que ha recopilado y la escribe en la pantalla o en un archivo.
 Nmap puede escribir salida en varios formatos. Nmap también ofrece un formato de salida basado en XML, entre otros.
+
+
+***
+
+
+## Consideraciones
+
+## Un Scan de puertos con NMAP puede romper un objetivo como un computador, servidor o red?
+
+Nmap no tiene ninguna función diseñada para bloquear redes o computadores destino. Por lo general, trata de "pisar" ligeramente. Por ejemplo, Nmap detecta paquetes descartados y se ralentiza cuando ocurren para evitar sobrecargar la red. Nmap tampoco envía ningún paquete corrupto. Los encabezados IP, TCP, UDP e ICMP son siempre apropiados, aunque el host de destino no necesariamente espera los paquetes. Por estas razones, ninguna aplicación, host o componente de red debería fallar nunca en función de una exploración de Nmap. Si lo hacen, es un error en el sistema que debe ser reparado por el proveedor de sistema o software.
