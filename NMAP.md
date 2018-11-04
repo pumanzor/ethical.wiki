@@ -8,11 +8,17 @@ Nmap 1997
 
 ### 3.- Reverse DNS resolution
 
-### 4.- Port Scanning
+### 4.- Port Scanning:
 
-### 5.- Version Detection
+Esta es la operación fundamental de Nmap. Las pruebas se envían y las respuestas (o no respuestas) a estas pruebas se usan para clasificar los puertos remotos en estados como open, closed o filtered. El escaneo de puertos se realiza de forma predeterminada, aunque puede omitirlo y seguir realizando algunas de las fases posteriores, de manera parcial especificando sus opciones particulares de línea de comandos (como --traceroute y --script) junto con un escaneo de ping (-sP) por ej.
+
+### 5.- Version Detection:
+
+Si se encuentra que algunos puertos están abiertos, Nmap puede determinar qué software de servidor se está ejecutando en el sistema remoto. Lo hace enviando una variedad de sondeos y comparando las respuestas con una base de datos de miles de firmas de servicios conocidas. La detección de versiones está habilitada por la opción -sV
 
 ### 6.- OS Detection:
+
+Si se solicita con la opción -0, Nmap continúa con la detección del sistema operativo. Diferentes sistemas operativos implementan estándares de red de manera sutilmente diferentes. Al medir estas diferencias, a menudo es posible determinar el sistema operativo que se ejecuta en un host remoto. Nmap compara las respuestas a un conjunto estándar de sondeos con una base de datos de más de mil respuestas conocidas del sistema operativo.
 
 ### 7.- Traceroute: 
 
@@ -22,5 +28,7 @@ Nmap contiene una implementación de traceroute optimizada, habilitada por la op
 
 El motor de secuencias de comandos de Nmap (NSE, por sus siglas en inglés) utiliza una colección de secuencias de comandos de propósito especial para obtener aún más información sobre sistemas remotos. NSE se basa en el lenguaje de programación Lua y en una biblioteca estándar diseñada para recopilar información de la red. Entre las facilidades que se ofrecen se encuentran la detección avanzada de versiones, la notificación de vulnerabilidades del servicio y el descubrimiento de puertas traseras y otro tipo de malware. NSE no se ejecuta a menos que usted lo solicite con opciones tales como --script o -sc
 
-9.- Output : Finalmente, Nmap reune toda la información que ha recopilado y la escribe en la pantalla o en un archivo.
+### 9.- Output
+
+Finalmente, Nmap reune toda la información que ha recopilado y la escribe en la pantalla o en un archivo.
 Nmap puede escribir salida en varios formatos. Nmap también ofrece un formato de salida basado en XML, entre otros.
