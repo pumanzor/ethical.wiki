@@ -2,12 +2,14 @@ Nmap 1997
 
 ## Fases de un scan con NMAP
 
-### 1.- Target Enumeration
+### 1.- Target Enumeration:
+
+En esta fase, Nmap investiga los host proporcionados por el usuario que pueden ser una combinación de nombres (domain.tld), direcciones IP, notaciones de red CIDR y más. Incluso puede usar -iR para pedirle a Nmap que elija sus objetivos por usted. Nmap resuelve estas entradas una lista de direcciones 1Pv4 o IPv6 a escanear. Esta fase no se puede omitir, ya que es esencial para una mayor exploración, pero se puede simplificar el procesamiento pasando solo direcciones IP para que Nmap no tenga que hacer una resolución de dns. Si pasa las opciones -sL -n (escaneo de lista sin resolución de DNS inversa), Nmap imprimirá los objetivos y no realizará más escaneos.
 
 ### 2.- host discovery
 
 Los escaneos de red generalmente comienzan descubriendo qué objetivos en la red están en línea y por lo tanto vale una investigación más profunda. Este proceso se llama descubrimiento de host o escaneo de ping. Nmap ofrece muchas técnicas de descubrimiento de host, que van desde solicitudes rápidas de ARP hasta elaboradas combinaciones de TCP,
-ICMP, y otros tipos de sondas. Esta fase se ejecuta de forma predeterminada, aunque puede omitirla (simplemente suponga que todas las IP de destino están en línea) utilizando la opción -PN (sin ping). Para salir después del descubrimiento del host, especifique -sP -n
+ICMP, y otros tipos de pruebas. Esta fase se ejecuta de forma predeterminada, aunque puede omitirla (simplemente suponga que todas las IP de destino están en línea) utilizando la opción -PN (sin ping). Para salir después del descubrimiento del host, especifique -sP -n
 
 ### 3.- Reverse DNS resolution:
 
