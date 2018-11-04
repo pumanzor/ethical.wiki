@@ -6,6 +6,9 @@ Nmap 1997
 
 ### 2.- host discovery
 
+Los escaneos de red generalmente comienzan descubriendo qué objetivos en la red están en línea y por lo tanto vale una investigación más profunda. Este proceso se llama descubrimiento de host o escaneo de ping. Nmap ofrece muchas técnicas de descubrimiento de host, que van desde solicitudes rápidas de ARP hasta elaboradas combinaciones de TCP,
+ICMP, y otros tipos de sondas. Esta fase se ejecuta de forma predeterminada, aunque puede omitirla (simplemente suponga que todas las IP de destino están en línea) utilizando la opción -PN (sin ping). Para salir después del descubrimiento del host, especifique -sP -n
+
 ### 3.- Reverse DNS resolution:
 
 Una vez que Nmap haya determinado qué hosts escanear, buscará la resolucion inversa de DNS de todos los hosts encontrados en línea por el escaneo de ping. A veces el nombre de un host proporciona pistas sobre su función y los nombres hacen que los informes sean más legibles que proporcionar solo números de IP. Este paso se puede omitir con la opción -n (sin resolución), o expandir para cubrir todas las IP de destino con -R (resolver todo).
