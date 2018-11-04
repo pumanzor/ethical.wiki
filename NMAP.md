@@ -2,7 +2,7 @@ Nmap 1997
 
 ## Fases de un scan con NMAP
 
-1.- Target Enumeration
+### 1.- Target Enumeration
 
 2.- host discovery
 
