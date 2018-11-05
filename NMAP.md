@@ -77,4 +77,14 @@ Los dispositivos no deben bloquearse al ser escaneados y, si lo hacen, los fabri
 - nmap 10.0.0.0/8 --exclude 10.6.0.0/16,ultra-sensitive-host.company.com
 - nmap -6 2001:800:40:2a03::3
 
+## Estados
 
+With nmap you would see one of four port status types: 
+
+Open       — Significa que el puerto es accesible y una aplicación está escuchando en él.
+
+Closed     — Significa que el puerto es inaccesible y ninguna aplicación está escuchando en él.
+
+Filtered   — Significa que nmap no fue capaz de descubrir si el puerta esta abierto o cerrado, o los paquetes estan siendo filtrados, probablemente signifique tambien que el target esta detras de un firewall.
+
+Unfiltered — Significa que los puertos son accesibles por nmap pero no es  posible averiguar si están abiertos o cerrados
