@@ -79,7 +79,7 @@ Los dispositivos no deben bloquearse al ser escaneados y, si lo hacen, los fabri
 
 ## Estados
 
-With nmap you would see one of four port status types: 
+Como resultado de un scan port, NMAP presenta 4 estados posibles:
 
 Open       — Significa que el puerto es accesible y una aplicación está escuchando en él.
 
