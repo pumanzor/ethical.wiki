@@ -53,10 +53,43 @@ En esta sección, se analizan los diversos objetivos primarios y secundarios que
     - Explotación real de una vulnerabilidad en una red, sistema o aplicación
     - Todas las anteriores
 
+#### Términos y definiciones de pruebas: 
+
+Esta fase analiza terminologías básicas con el cliente y ayuda al cliente a comprender bien los términos.
+
+#### Reglas de compromiso: 
+
+Esta sección define el tiempo de prueba, la línea de tiempo, los permisos para atacar y las reuniones regulares para actualizar el estado de la prueba en curso. Las preguntas comunes relacionadas con las reglas de compromiso son las siguientes:
+
+* ¿A qué hora desea que se realicen estas pruebas?
+* Durante el horario comercial
+*"Fuera del horario comercial
+* Horas de fin de semana
+* Durante una ventana de mantenimiento del sistema
+* ¿Se realizarán estas pruebas en un entorno de producción?
+* Si los entornos de producción no deberían verse afectados, ¿existe un entorno similar (sistemas de desarrollo o prueba) que pueda usarse para realizar la prueba de penetración?
+* ¿Quién es el punto de contacto técnico?
+
+
 
 ***
 
 ### Intelligence gathering
+
+En la etapa de recopilación de inteligencia, debe reunir la mayor cantidad de información posible sobre la red de destino. La red objetivo podría ser un sitio web, una organización o una gran empresa. El aspecto más importante es recopilar información sobre el objetivo de las redes sociales y usar Google Hacking (una forma de extraer información confidencial de Google mediante consultas específicas) para encontrar información confidencial y sensible relacionada con la organización que se va a probar. La huella de la organización mediante ataques activos y pasivos también puede ser un enfoque.
+
+La fase de recopilación de inteligencia es uno de los aspectos más cruciales de las pruebas de penetración.
+El conocimiento adquirido correctamente sobre el objetivo ayudará al probador a simular y ataques exactos, en lugar de probar todos los mecanismos de ataque posibles; también ayudará a el probador ahorra una cantidad de tiempo considerable también. Esta fase consumirá del 40 al 60 por ciento del tiempo total de las pruebas, ya que obtener acceso al objetivo depende principalmente de qué tan bien se haya marcado la huella del sistema.
+
+Un pentester debe obtener un conocimiento adecuado sobre el objetivo al realizar una variedad de exploraciones, buscar puertos abiertos, identificar el servicio y elegir qué servicios pueden ser vulnerables y cómo utilizarlos para ingresar al sistema deseado.
+
+Los procedimientos seguidos durante esta fase son necesarios para identificar las políticas y los mecanismos de seguridad que se implementan actualmente en la infraestructura de destino y en qué medida pueden evitarse.
+Vamos a discutir esto usando un ejemplo. Considere una prueba de caja negra contra un servidor web donde el cliente desea realizar una prueba de stress de red:
+
+Aquí, probaremos un servidor para verificar qué nivel de ancho de banda y estrés de recursos puede soportar el servidor o, en términos simples, cómo responde el servidor al ataque de Denegación de Servicio (DoS). Un ataque DoS o una prueba de esfuerzo es el nombre dado al procedimiento de envío de solicitudes o datos indefinidos a un servidor para verificar si el servidor puede manejar y responder a todas las solicitudes con éxito o bloqueos que causan un DoS. 
+
+Un DoS también puede ocurrir si el servicio de destino es vulnerable a solicitudes o paquetes especialmente diseñados. Para lograr esto, iniciamos nuestra herramienta de prueba de estrés en la red y lanzamos un ataque hacia un sitio web objetivo. Sin embargo, después de unos segundos de lanzar el ataque, vemos que el servidor no responde a nuestro navegador y el sitio no se abre. Además, aparece una página que dice que el sitio web está actualmente fuera de línea. Entonces, ¿qué significa esto? ¿Sacamos con éxito el servidor web que queríamos? No En realidad, es un signo de un mecanismo de protección establecido por el administrador del servidor que detectó nuestra intención malintencionada de desarmar el servidor y, por lo tanto, resultó en la prohibición de nuestra dirección IP. Por lo tanto, debemos recopilar información correcta e identificar varios servicios de seguridad en el destino antes de lanzar un ataque
+
 
 ### Threat modeling
 
