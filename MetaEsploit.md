@@ -90,6 +90,25 @@ Aquí, probaremos un servidor para verificar qué nivel de ancho de banda y estr
 
 Un DoS también puede ocurrir si el servicio de destino es vulnerable a solicitudes o paquetes especialmente diseñados. Para lograr esto, iniciamos nuestra herramienta de prueba de estrés en la red y lanzamos un ataque hacia un sitio web objetivo. Sin embargo, después de unos segundos de lanzar el ataque, vemos que el servidor no responde a nuestro navegador y el sitio no se abre. Además, aparece una página que dice que el sitio web está actualmente fuera de línea. Entonces, ¿qué significa esto? ¿Sacamos con éxito el servidor web que queríamos? No En realidad, es un signo de un mecanismo de protección establecido por el administrador del servidor que detectó nuestra intención malintencionada de desarmar el servidor y, por lo tanto, resultó en la prohibición de nuestra dirección IP. Por lo tanto, debemos recopilar información correcta e identificar varios servicios de seguridad en el destino antes de lanzar un ataque
 
+Un mejor enfoque es probar el servidor web desde un rango de IP diferente. Tal vez mantener dos o tres servidores privados virtuales diferentes para la prueba sea el enfoque correcto. Además, se aconseja que pruebe todos los vectores de ataque en un entorno virtual antes de lanzar estos vectores de ataque en los objetivos reales. 
+
+La validación adecuada de los vectores de ataque es obligatoria porque si no validamos los vectores de ataque antes del ataque, puede bloquear el servicio en el objetivo, lo que no es favorable en absoluto. Las pruebas de estrés de red deben realizarse hacia el final del ataque o en una ventana de mantenimiento. Además, siempre es útil pedir al cliente las direcciones IP de la lista blanca, que se utilizan para las pruebas.
+
+Ahora, veamos el segundo ejemplo. Considere una prueba de caja negra contra un servidor Windows 2012. Al escanear el servidor de destino, encontramos que el puerto 80 y el puerto 8080 están abiertos. En el puerto 80, vemos que se está ejecutando la última versión de Internet Information Services (IIS), mientras que en el puerto 8080, descubrimos que la versión vulnerable del servidor Proxy squid se está ejecutando, que es propensa a la falla de ejecución remota de código.
+
+Sin embargo, cuando intentamos explotar esta versión vulnerable de Squid, la vulnerabilidad falla. La situación es un escenario típico donde el firewall bloquea el tráfico entrante malicioso.
+
+En este caso, simplemente podemos cambiar nuestro enfoque de conexión desde el servidor, que establecerá una conexión desde el destino a nuestro sistema, en lugar de que nosotros nos conectemos directamente al servidor. El cambio puede resultar más exitoso, ya que los cortafuegos se configuran comúnmente para inspeccionar el tráfico de ingreso en lugar del tráfico de egreso.
+
+Como proceso, esta fase se puede dividir en los siguientes puntos clave:
+
+* Selección de objetivo: seleccionar los objetivos a atacar, identificar los objetivos del ataque y la hora del ataque.
+
+* Recopilación encubierta: implica la recopilación de datos del sitio físico, el equipo en uso y el buceo en basureros. Esta fase es solo una parte de las pruebas de caja blanca en el lugar.
+
+* Footprinting: Consiste en escaneos activos o pasivos para identificar varios tecnologías y software implementados en el destino, que incluye escaneo de puertos, banner grabbing y así sucesivamente.
+
+* Identificación de mecanismos de protección: Esto implica la identificación de firewalls, sistemas de filtrado, protecciones basadas en host y en la red, etc.
 
 ### Threat modeling
 
