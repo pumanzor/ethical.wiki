@@ -138,9 +138,12 @@ El análisis de vulnerabilidad es el proceso de descubrir fallas en un sistema o
 
 La investigación se refiere a verificar una vulnerabilidad que se encuentra y desencadenarla para demostrar su presencia.
 
-
 ### Exploitation
 
-### Post-Exploitation
+La fase de explotación implica aprovechar las vulnerabilidades descubiertas previamente. Esta etapa es la fase de ataque real. En esta fase, un pentester activa explotaciones en las vulnerabilidades de destino de un sistema para obtener acceso.
+
+La fase posterior a la explotación es la última fase de la explotación. Esta etapa cubre varias tareas que podemos realizar en un sistema explotado, como elevar privilegios, cargar/descargar archivos, hacer pivotes, etc.
 
 ### Reporting
+
+La creación de un informe formal de toda la prueba de penetración es la última fase que se lleva a cabo mientras se realiza una prueba de penetración. La identificación de vulnerabilidades clave, la creación de tablas y gráficos, las recomendaciones y las correcciones propuestas son una parte vital del informe de la prueba de penetración.
