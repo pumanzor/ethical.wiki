@@ -25,8 +25,16 @@ Los requisitos incluyen privilegios especiales, acceso a sistemas críticos, cre
 Esta sección revisa el alcance del proyecto y estima el tamaño de la proyecto. El alcance también define qué incluir para la prueba y qué excluir de la prueba. El probador también analiza los rangos de IP y los dominios bajo el alcance y el tipo de prueba (caja negra o caja blanca). En el caso de una prueba de caja blanca, el evaluador también analiza el tipo de acceso y las credenciales requeridas; El probador también crea, recopila y mantiene cuestionarios para los administradores. El cronograma y la duración de la prueba, ya sea para incluir pruebas de estrés o no, y el pago, se incluyen en el alcance. Un documento de alcance general proporciona respuestas a las siguientes preguntas:
 
    * ¿Cuáles son las preocupaciones de seguridad más importantes de la organización objetivo?
-
    * ¿Qué hosts específicos, rangos de direcciones de red o aplicaciones se deben probar?
+   * ¿Qué hosts específicos, rangos de direcciones de red o aplicaciones NO se deben probar explícitamente?
+   * ¿Hay terceros que posean sistemas o redes que estén dentro del alcance, y qué sistemas tienen (el permiso por escrito debe haber sido obtenido por adelantado por la organización objetivo)?
+   * ¿Se realizará la prueba en un entorno de producción en vivo o en un entorno de prueba?
+   * ¿La prueba de penetración incluirá las siguientes técnicas de prueba: barrido de ping de rangos de red, escaneo de puertos de hosts objetivo, escaneo de vulnerabilidades de objetivos, penetración de objetivos, manipulación a nivel de aplicación, ingeniería inversa Java / ActiveX del lado del cliente, intentos de penetración física , ¿Ingeniería social?
+   * ¿La prueba de penetración incluirá pruebas internas de red? Si es así, ¿cómo se obtendrá el acceso?
+   * ¿Los sistemas cliente/usuario final están incluidos en el alcance? Si es así, ¿cuántos clientes serán apalancados?
+   * ¿Se permite la ingeniería social? Si es así, ¿cómo se puede usar?
+   * ¿Se permiten los ataques de denegación de servicio?
+   * ¿Se permiten controles/explotaciones peligrosas?
 
 ### Intelligence gathering
 
