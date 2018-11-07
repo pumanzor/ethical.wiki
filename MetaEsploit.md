@@ -112,7 +112,32 @@ Como proceso, esta fase se puede dividir en los siguientes puntos clave:
 
 ### Threat modeling
 
+El modelado de amenazas ayuda a realizar una prueba de penetración integral. Esta fase se centra en modelar las amenazas verdaderas, su efecto y su categorización en función del impacto que pueden causar. En función del análisis realizado durante la fase de recopilación de inteligencia, podemos modelar los mejores vectores de ataque posibles. El modelado de amenazas se aplica al análisis de activos empresariales, análisis de procesos, análisis de amenazas y análisis de capacidad de amenazas. Esta fase responde al siguiente conjunto de preguntas:
+
+* ¿Cómo podemos atacar una red en particular?
+* ¿A qué secciones críticas necesitamos acceder?
+* ¿Qué enfoque es el más adecuado para el ataque?
+* ¿Cuáles son las amenazas mejor calificadas?
+
+El modelado de amenazas ayudarán a un pentester a realizar el siguiente conjunto de operaciones:
+
+* Reúna documentación relevante sobre amenazas de alto nivel.
+* Identificar los activos de una organización sobre una base categórica
+* Identificar y categorizar riesgos.
+* Mapeo de amenazas a los activos de una corporación.
+
+Esta fase ayudara a definir los activos de mayor prioridad con riesgos que pueden influir en estos activos.
+
+Considere una prueba de caja negra contra el sitio web de una empresa. Aquí, la información sobre los clientes de la compañía es el principal activo. También es posible que en una base de datos diferente en el mismo backend, los registros de transacciones también se almacenen. En este caso, un atacante puede usar la amenaza de una inyección de SQL para pasar a la base de datos de registros de transacciones. Por lo tanto, los registros de transacciones son el activo secundario. Teniendo en cuenta los impactos, podemos mapear el riesgo del ataque de inyección SQL a los activos.
+
+Los escáneres de vulnerabilidad como Nexpose y la versión Pro de Metasploit pueden ayudar a modelar amenazas de manera precisa y rápida mediante el uso del enfoque automatizado. Por lo tanto, puede resultar útil al realizar pruebas exhaustivas.
+
 ### Vulnerability analisis
+
+El análisis de vulnerabilidad es el proceso de descubrir fallas en un sistema o una aplicación. Estas fallas pueden variar de un servidor a las aplicaciones web, de un diseño de aplicaciones inseguro a servicios de bases de datos vulnerables y de un servidor basado en VOIP a servicios basados en SCADA. Esta fase contiene tres mecanismos diferentes, que son pruebas, validación e investigación. Las pruebas consisten en pruebas activas y pasivas. La validación consiste en eliminar los falsos positivos y confirmar la existencia de vulnerabilidades mediante validaciones manuales.
+
+La investigación se refiere a verificar una vulnerabilidad que se encuentra y desencadenarla para demostrar su presencia.
+
 
 ### Exploitation
 
