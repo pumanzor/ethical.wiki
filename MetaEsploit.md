@@ -36,6 +36,19 @@ Esta sección revisa el alcance del proyecto y estima el tamaño de la proyecto.
    * ¿Se permiten los ataques de denegación de servicio?
    * ¿Se permiten controles/explotaciones peligrosas?
 
+#### Objetivos: En esta sección, se analizan los diversos objetivos primarios y secundarios que se pretende lograr con una prueba de penetración. Las preguntas comunes relacionadas con los objetivos son las siguientes:
+
+* ¿Cuál es el requisito empresarial para esta prueba de penetración?
+
+* ¿Es la prueba requerida por una auditoría regulatoria o simplemente un procedimiento estándar?
+
+* ¿Cuáles son los objetivos?
+    - Mapear vulnerabilidades
+    - Demostrar que existen las vulnerabilidades.
+    - Probar la respuesta al incidente.
+    - Explotación real de una vulnerabilidad en una red, sistema o aplicación
+    - Todas las anteriores
+
 ### Intelligence gathering
 
 ### Threat modeling
