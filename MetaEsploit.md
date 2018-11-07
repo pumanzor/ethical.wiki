@@ -36,7 +36,9 @@ Esta sección revisa el alcance del proyecto y estima el tamaño de la proyecto.
    * ¿Se permiten los ataques de denegación de servicio?
    * ¿Se permiten controles/explotaciones peligrosas?
 
-#### Objetivos: En esta sección, se analizan los diversos objetivos primarios y secundarios que se pretende lograr con una prueba de penetración. Las preguntas comunes relacionadas con los objetivos son las siguientes:
+#### Objetivos: 
+
+En esta sección, se analizan los diversos objetivos primarios y secundarios que se pretende lograr con una prueba de penetración. Las preguntas comunes relacionadas con los objetivos son las siguientes:
 
 * ¿Cuál es el requisito empresarial para esta prueba de penetración?
 
