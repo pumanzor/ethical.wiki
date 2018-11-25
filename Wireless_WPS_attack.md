@@ -9,3 +9,16 @@ Sin embargo, hay más vulnerabilidades:
 * De los ocho caracteres del pin WPS, el último carácter es una suma de comprobación de los siete anteriores y, por lo tanto, predecible, dejando un máximo de 10,000,000 opciones
 
 * Además, los primeros cuatro y los siguientes tres de los caracteres restantes se verifican por separado, lo que significa que hay 10 ^ 4 + 10 ^ 3 opciones u 11,000. A través de las dos decisiones tomadas en el mecanismo de autenticación, hemos pasado de 100,000,000 posibles. Combinaciones hasta 11.000. Esto equivale a una diferencia de seis horas cuando se fuerza el algoritmo de forma bruta. Son estas decisiones las que hacen que los ataques contra WPS sean viables. En el próximo ejercicio de laboratorio, iremos identificando y atacando configuraciones de WPS vulnerables con Wash y Reaver.
+
+
+***
+
+Siga las instrucciones dadas para comenzar:
+
+1. Antes de atacar un punto de acceso habilitado para WPS, necesitamos crear uno. El TPLink que usamos tiene esta función activada de forma predeterminada, lo cual es preocupante pero útil. Para verificar esto, podemos iniciar sesión en nuestro enrutador y hacer clic en WPS. Debe parecerse a lo siguiente:
+
+2. Ahora hemos confirmado que está listo. Necesitamos establecer nuestro objetivo. Necesitamos configurar nuestro entorno de prueba. Vamos a utilizar la herramienta Wash, esta requiere una interfaz de monitoreo para funcionar con el siguiente comando:
+
+**airmon-ng start wlan0**
+
+La salida será la siguiente:
