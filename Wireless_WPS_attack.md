@@ -1,4 +1,4 @@
-Ataques WPS
+### Ataques WPS
 
 La configuración inalámbrica protegida (WPS) se introdujo en 2006 para ayudar a los usuarios sin conocimientos inalámbricos a tener redes seguras. La idea era que su dispositivo Wi-Fi tuviera un solo valor oculto codificado que permitiría el acceso con la memorización clave. Los nuevos dispositivos se autenticarían presionando un botón en el enrutador Wi-Fi. Las personas fuera de la casa que no tienen acceso al dispositivo no podrían tener acceso, lo que reduce los problemas relacionados con el recuerdo de las claves WPA o la configuración de claves cortas.
 
