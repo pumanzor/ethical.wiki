@@ -1,1 +1,11 @@
-WPA
+Ataques WPS
+
+La configuración inalámbrica protegida (WPS) se introdujo en 2006 para ayudar a los usuarios sin conocimientos inalámbricos a tener redes seguras. La idea era que su dispositivo Wi-Fi tuviera un solo valor oculto codificado que permitiría el acceso con la memorización clave. Los nuevos dispositivos se autenticarían presionando un botón en el enrutador Wi-Fi. Las personas fuera de la casa que no tienen acceso al dispositivo no podrían tener acceso, lo que reduce los problemas relacionados con el recuerdo de las claves WPA o la configuración de claves cortas.
+
+A finales de 2011, se reveló una vulnerabilidad de seguridad que permitía los ataques de fuerza bruta en el sistema de autenticación WPS. El tráfico requerido para negociar un intercambio de WPS era falsificado, y el pin de WPS en sí mismo tiene solo ocho caracteres entre 0-9. Para empezar, esto proporciona solo 100,000,000 de posibilidades en comparación con una contraseña azAZ09 de ocho caracteres que tiene 218,340,105,584,896 combinaciones.
+
+Sin embargo, hay más vulnerabilidades:
+
+* De los ocho caracteres del pin WPS, el último carácter es una suma de comprobación de los siete anteriores y, por lo tanto, predecible, dejando un máximo de 10,000,000 opciones
+
+* Además, los primeros cuatro y los siguientes tres de los caracteres restantes se verifican por separado, lo que significa que hay 10 ^ 4 + 10 ^ 3 opciones u 11,000. A través de las dos decisiones tomadas en el mecanismo de autenticación, hemos pasado de 100,000,000 posibles. Combinaciones hasta 11.000. Esto equivale a una diferencia de seis horas cuando se fuerza el algoritmo de forma bruta. Son estas decisiones las que hacen que los ataques contra WPS sean viables. En el próximo ejercicio de laboratorio, iremos identificando y atacando configuraciones de WPS vulnerables con Wash y Reaver.
