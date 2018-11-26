@@ -34,3 +34,5 @@ wash -i wlan0mon
 6. Reaver intenta mediante fuerza bruta romper el pin WPS para una dirección MAC determinada. La sintaxis para iniciar esto es la siguiente:
 
 reaver -i wlan0mon -b <mac> -vv
+
+7. Una vez que se inicia, la herramienta ejecuta todas las combinaciones posibles para el WPS e intenta autenticarse. Una vez que haga esto, devolverá el código WPS y la contraseña, como se muestra en la siguiente captura de pantalla:
