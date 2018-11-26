@@ -29,10 +29,16 @@ wash -i wlan0mon
 
 4.- Wash desplegara todos los dispositivos cercanos dentro del rango de alcance wireless que soporten WPS así como si tienen WPS activo o desbloqueado y qué versión se está ejecutando:
 
-5. Podemos ver que la red de Wireless Lab es compatible con WPS. Utiliza la versión 1 y no está bloqueada. Fantástico. Tomamos nota de la dirección MAC, que en este caso es E8:94:F6:62:1E:8E, ya que se usará para apuntar a nuestra próxima herramienta: reaver.
+5. Podemos ver que la red de Wireless Lab es compatible con WPS. Utiliza la versión 1 y no está bloqueada. Fantástico. Tomamos nota de la dirección MAC, que en este caso es A1:04:FE:34:12:A9, ya que se usará para apuntar a nuestra próxima herramienta: reaver.
 
 6. Reaver intenta mediante fuerza bruta romper el pin WPS para una dirección MAC determinada. La sintaxis para iniciar esto es la siguiente:
 
 reaver -i wlan0mon -b <mac> -vv
 
 7. Una vez que se inicia, la herramienta ejecuta todas las combinaciones posibles para el WPS e intenta autenticarse. Una vez que haga esto, devolverá el código WPS y la contraseña, como se muestra en la siguiente captura de pantalla:
+
+8. Con WPA-PSK en la mano, podemos autenticarnos normalmente ahora. Dejé mi dispositivo con el WPA-PSK predeterminado que coincide con el pin WPS. Sin embargo, si desea autenticarse con el pin WPS, puede hacerlo especificando el pin en reaver con el siguiente comando:
+
+reaver -i wlan0mon -b <mac> -vv -p 12341234
+
+Reemplaza mi pin con el tuyo.
