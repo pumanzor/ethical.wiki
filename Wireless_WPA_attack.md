@@ -54,3 +54,8 @@ hashcat -m 2500  uu.hccap -a 3 ?a?a?a?a?a?a?a?a
     8 = Prince
 
 https://hashcat.net/cap2hccapx/
+
+aircrack-ng input.cap -J output
+
+hashcat -m 2500 /home/pablou/o27.hccap /home/pablou/rockyou.txt
+
