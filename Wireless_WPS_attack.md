@@ -25,7 +25,7 @@ La salida será la siguiente:
 
 3. Tenemos una interfaz de monitoreo configurada como wlan0mon, y podemos llamar a Lavar con el siguiente comando:
 
-wash -i wlan0mon
+**wash -i wlan0mon**
 
 4.- Wash desplegara todos los dispositivos cercanos dentro del rango de alcance wireless que soporten WPS así como si tienen WPS activo o desbloqueado y qué versión se está ejecutando:
 
@@ -33,12 +33,12 @@ wash -i wlan0mon
 
 6. Reaver intenta mediante fuerza bruta romper el pin WPS para una dirección MAC determinada. La sintaxis para iniciar esto es la siguiente:
 
-reaver -i wlan0mon -b <mac> -vv
+**reaver -i wlan0mon -b <mac> -vv**
 
 7. Una vez que se inicia, la herramienta ejecuta todas las combinaciones posibles para el WPS e intenta autenticarse. Una vez que haga esto, devolverá el código WPS y la contraseña, como se muestra en la siguiente captura de pantalla:
 
 8. Con WPA-PSK en la mano, podemos autenticarnos normalmente ahora. Dejé mi dispositivo con el WPA-PSK predeterminado que coincide con el pin WPS. Sin embargo, si desea autenticarse con el pin WPS, puede hacerlo especificando el pin en reaver con el siguiente comando:
 
-reaver -i wlan0mon -b <mac> -vv -p 12341234
+**reaver -i wlan0mon -b <mac> -vv -p 12341234**
 
 Reemplaza mi pin con el tuyo.
