@@ -30,3 +30,7 @@ wash -i wlan0mon
 4.- Wash desplegara todos los dispositivos cercanos dentro del rango de alcance wireless que soporten WPS así como si tienen WPS activo o desbloqueado y qué versión se está ejecutando:
 
 5. Podemos ver que la red de Wireless Lab es compatible con WPS. Utiliza la versión 1 y no está bloqueada. Fantástico. Tomamos nota de la dirección MAC, que en este caso es E8:94:F6:62:1E:8E, ya que se usará para apuntar a nuestra próxima herramienta: reaver.
+
+6. Reaver intenta mediante fuerza bruta romper el pin WPS para una dirección MAC determinada. La sintaxis para iniciar esto es la siguiente:
+
+reaver -i wlan0mon -b <mac> -vv
