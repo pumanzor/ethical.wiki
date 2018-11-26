@@ -52,3 +52,5 @@ hashcat -m 2500  uu.hccap -a 3 ?a?a?a?a?a?a?a?a
     5 = Table-Lookup
 
     8 = Prince
+
+https://hashcat.net/cap2hccapx/
