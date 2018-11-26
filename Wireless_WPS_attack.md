@@ -22,3 +22,11 @@ Siga las instrucciones dadas para comenzar:
 **airmon-ng start wlan0**
 
 La salida será la siguiente:
+
+3. Tenemos una interfaz de monitoreo configurada como wlan0mon, y podemos llamar a Lavar con el siguiente comando:
+
+wash -i wlan0mon
+
+4.- Wash desplegara todos los dispositivos cercanos dentro del rango de alcance wireless que soporten WPS así como si tienen WPS activo o desbloqueado y qué versión se está ejecutando:
+
+5. Podemos ver que la red de Wireless Lab es compatible con WPS. Utiliza la versión 1 y no está bloqueada. Fantástico. Tomamos nota de la dirección MAC, que en este caso es E8:94:F6:62:1E:8E, ya que se usará para apuntar a nuestra próxima herramienta: reaver.
